@@ -143,7 +143,7 @@ Favorite molecules by category:
 
 <table>
 <tr><td>
-<kbd>Beyond the lab:</kbd> &nbsp; I paint, work with ceramics, and draw, and I love turning complex ideas into colorful visualizations that actually click for the people I share them with. If there's a way to make something more colorful, I'll find it.
+<kbd>Beyond Work:</kbd> &nbsp; I like to paint, work with ceramics, and draw, and I love turning complex ideas into colorful visualizations that actually click for the people I share them with. If there's a way to make something more colorful, I'll find it.
 </td></tr>
 </table>
 <br/>
